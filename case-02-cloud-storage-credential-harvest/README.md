@@ -23,7 +23,7 @@ An unsolicited HTML email bearing the high-urgency subject line *"⛔ ACCOUNT SU
 
 ## 📂 2. Evidence & Artifacts
 
-* 📄 **[Sanitized Raw Email Sample (`.eml.txt`)](phishing_sample_2026-11-23.eml.txt)** — Complete raw RFC 5322 headers, MIME digest boundaries, and obfuscated HTML payload with target PII redacted.
+* 📄 **[Sanitized Raw Email Sample (`.eml.txt`)](phishing,sanitized_sample_4.12.emlt)** — Complete raw RFC 5322 headers, MIME digest boundaries, and obfuscated HTML payload with target PII redacted.
 
 | Header / Body Artifact | Observed Value | Security Assessment |
 | :--- | :--- | :--- |
