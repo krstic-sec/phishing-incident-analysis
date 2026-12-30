@@ -16,6 +16,7 @@ A structured Blue Team / SOC portfolio repository documenting real-world phishin
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`IR-2026-1104`** | Nov 4, 2026 | **Social Engineering / Pretexting**<br>GitHub OSINT Scraping & Reply-Chain Lure (*"Hector Miller"*) | `hectormiller984321@gmail[.]com`<br>`211.22.182[.]103` (HiNet, TW) | 🔴 Malicious | [View Case #1](case-01-reply-chain-social-engineering/README.md) |
 | **`IR-2026-1123`** | Nov 23, 2026 | **Credential & Payment Harvesting**<br>Cloud Storage Renewal Lure via GCS & Bayesian Poisoning | `alert-703-238334@fsoub[.]siy`<br>`sb048.globalleadmatrix[.]my[.]id`<br>`217.18.210[.]147` / `51.38.1[.]71`<br>`hxxp://storage[.]googleapis[.]com/ohedikechnew/...` | 🔴 Malicious | [View Case #2](case-02-cloud-storage-credential-harvest/README.md) |
+| **`IR-2026-1230`** | Dec 30, 2026 | **Credential / Card Harvesting & Brand Impersonation**<br>OLX.ba / Viber Courier Lure (*X Express* typo-squat) | `x-expres[.]com`<br>`hxxps://x-expres[.]com/receive/2507955`<br>`+385 99 [REDACTED]`<br>`104.21.64[.]82` / `172.67.179[.]111` (Cloudflare) | 🔴 Malicious | [View Case #3](case-03-olx-viber-courier-phishing/README.md) |
 
 ---
 
